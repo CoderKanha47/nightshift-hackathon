@@ -1,0 +1,9 @@
+tirion/
+node_modules/
+dist/
+coverage/
+.env
+*.log
+*.sqlite
+logs/
+.tirion/
